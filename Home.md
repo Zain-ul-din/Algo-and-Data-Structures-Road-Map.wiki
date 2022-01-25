@@ -160,7 +160,7 @@ Func(Node<T>* node, bool &stopItr);
 
 <br/>
 
-***OPERATOR OVERLOADING:***
+**OPERATOR OVERLOADING:**
 
 ```c++
  Node<T>* Priority_DLinkedList<T>::operator [] (int &index);
