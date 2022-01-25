@@ -28,15 +28,18 @@ public:
 // Doubly Linked List
 template<class T> class DLinkedList{}
 ```
+#
 **CONSTRUCTOR:**
+
+<br/>
 
 ```c++
 DLinkedList(void) = default;
 ```
-
+#
 **PUBLIC METHODS:**
 
-#
+<br/>
 
 ```c++
  void DLinkedList<T>::Push(T& data);
@@ -96,9 +99,11 @@ DLinkedList(void) = default;
 void DLinkedList<T>::Display();
 ```
 `Displays all list data on console`
-
-**GETTER:**
 #
+**GETTER:**
+
+<br/>
+
 ```c++
 Node<T>* DLinkedList<T>::getHead() const;
 ```
@@ -122,7 +127,10 @@ Priority linked list use 'doubly-linked list' functionality and it stores data i
 template<class T>
 class Priority_DLinkedList{}
 ```
+#
 **CONSTRUCTOR:**
+
+<br/>
 
 ```c++
 Priority_DLinkedList(void);
@@ -159,8 +167,10 @@ Func(Node<T>* node, bool &stopItr);
 #
 
 <br/>
-
+#
 **OPERATOR OVERLOADING:**
+
+<br/>
 
 ```c++
  Node<T>* Priority_DLinkedList<T>::operator [] (int &index);
