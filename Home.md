@@ -108,3 +108,85 @@ Node<T>* DLinkedList<T>::getTail() const;
 ```
 #
 
+> Priority Doubly-Linked List Data Structure
+<h5 align="center">
+Priority linked list use 'doubly-linked list' functionality and it stores data in sorted order
+</h5>
+
+
+<br/>
+
+<p align="center"> Class Declaration</p1>
+
+```C++
+template<class T>
+class Priority_DLinkedList{}
+```
+**CONSTRUCTOR:**
+
+```c++
+Priority_DLinkedList(void);
+```
+
+**PUBLIC METHODS:**
+ 
+#
+
+```c++
+ void Priority_DLinkedList<T>::Insert(T& data,bool save=true);
+```
+``Inserts data in a sorted format. the second argument 'save' allow to save data in text-file ``
+#
+
+```c++
+ void Priority_DLinkedList<T>::Display(void);
+```
+`Displays all data on console`
+
+#
+
+```c++
+ template<class CB>
+    void Priority_DLinkedList<T>::ForEach(CB Func);
+```
+`ForEach Allow to access all nodes in the list. Where 'CB' is a callBack function that'll be called after every iteration`
+`Signature of the function must be same like given in example`
+```c++
+// Example : CallBack Signature
+Func(Node<T>* node, bool &stopItr);
+```
+` 'bool &stopItr' is a flag by default it's false but, if it'll true iteration will stop `
+#
+
+<br/>
+
+***OPERATOR OVERLOADING:***
+
+```c++
+ Node<T>* Priority_DLinkedList<T>::operator [] (int &index);
+```
+` Returns Value at the given index. return null in the case of 'out of index' `
+#
+```c++
+ friend ostream& operator << (ostream& out , Priority_DLinkedList<T> list)
+```
+`std output`
+#
+```c++
+ void Priority_DLinkedList<T>::operator -= (int id);
+```
+`Remove Element by given index`
+#
+```c++
+ void Priority_DLinkedList<T>::operator ++();
+```
+`Save Data to file if any changes occur on run time`
+#
+```c++
+ void operator += (T& data);
+```
+ `Similar to 'void Priority_DLinkedList<T>::Insert(T& data,bool save=true)' but no 2nd argu`
+#
+-----------------------------------------------------------------------------------------------------------
+👍 👍 👍 👍 👍 👍 👍 
+
