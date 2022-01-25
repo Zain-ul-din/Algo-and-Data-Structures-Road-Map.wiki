@@ -3,6 +3,7 @@
 <h3 align = "center" >Project Docs</h3>
 
 ---
+>Contact Class
 <br/>
 <h5 align= "center " > Class Declaration</h5>
 
@@ -11,7 +12,14 @@
 #define ll long long // call long long as ll hereinafter
 class Contact {};
 ```
-
+**PRIVATE DATA:**
+```c++
+private:
+    string userName;
+    ll userContactNumber;
+    bool fav;
+```
+#
 **CONSTRUCTOR:**
 #
 `Default`
@@ -54,6 +62,51 @@ void Contact::setUserContactNumber(ll userContactNumber);
 void Contact::SetFav(bool state);
 ```
 #
+**OPERATOR OVERLOADING:**
+#
+```c++
+ friend ostream& operator << (ostream& out, Contact& contact);
+```
+`STD output`
+#
+```c++
+ friend istream& operator >>(istream& in, Contact& contact);
+```
+`STD input`
+#
+```c++
+ friend ofstream& operator << (ofstream& fileOut , Contact& contact);
+```
+`STD ofstream `
+#
+```c++
+bool Contact::operator == (Contact& contact);
+```
+`Return Comparison of both Name & ContactNumber (name == obj.name) && (contact == obj.contact)`
+#
+```c++
+bool Contact::operator >= (Contact& contact);
+```
+`Returns Obj` >= Obj2 . Compares only name!`
+#
+```c++
+bool Contact::operator <= (Contact& contact);
+```
+`Returns Obj1 <= Obj2 . Compares only name!`
+#
+```c++
+bool Contact::operator != (Contact& obj);
+```
+`Returns Obj1 != Obj2 . Compares both name and number!`
+#
+**STATIC METHODS:**
+#
+```c++
+static Contact Contact::StrToContact(string ss);
+```
+`Converts std::string to Contact Class Object`
+#
+
 
 
 
