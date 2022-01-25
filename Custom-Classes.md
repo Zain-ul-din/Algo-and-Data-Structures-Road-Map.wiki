@@ -21,7 +21,9 @@ private:
 ```
 #
 **CONSTRUCTOR:**
-#
+
+<br/>
+
 `Default`
 ```c++
 Contact();
@@ -34,7 +36,9 @@ Contact(const string& userName, ll& userContactNumber);
 ```
 #
 **PUBLIC METHODS:**
-#
+
+<br/>
+
 ```c++
 string Contact::ToString();
 ```
@@ -46,6 +50,9 @@ bool Contact::IsFavourite(void);
 `Returns Contact is Favourite`
 #
 **GETTER / SETTER:**
+
+<br/>
+
 ```c++
 const string& Contact::getUserName();
 ```
@@ -63,7 +70,9 @@ void Contact::SetFav(bool state);
 ```
 #
 **OPERATOR OVERLOADING:**
-#
+
+<br/>
+
 ```c++
  friend ostream& operator << (ostream& out, Contact& contact);
 ```
@@ -87,7 +96,7 @@ bool Contact::operator == (Contact& contact);
 ```c++
 bool Contact::operator >= (Contact& contact);
 ```
-`Returns Obj` >= Obj2 . Compares only name!`
+`Returns Obj >= Obj2 . Compares only name!`
 #
 ```c++
 bool Contact::operator <= (Contact& contact);
@@ -100,7 +109,9 @@ bool Contact::operator != (Contact& obj);
 `Returns Obj1 != Obj2 . Compares both name and number!`
 #
 **STATIC METHODS:**
-#
+
+<br/>
+
 ```c++
 static Contact Contact::StrToContact(string ss);
 ```
