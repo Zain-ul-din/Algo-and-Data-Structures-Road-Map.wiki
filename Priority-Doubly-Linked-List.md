@@ -113,6 +113,12 @@ Node<T>* DLinkedList<T>::getTail() const;
 ```
 #
 
+<br/>
+
+---
+
+<br/>
+
 > Priority Doubly-Linked List Data Structure
 <h5 align="center">
 Priority linked list use 'doubly-linked list' functionality and it stores data in sorted order
@@ -128,6 +134,7 @@ template<class T>
 class Priority_DLinkedList{}
 ```
 #
+
 **CONSTRUCTOR:**
 
 <br/>
@@ -135,10 +142,10 @@ class Priority_DLinkedList{}
 ```c++
 Priority_DLinkedList(void);
 ```
-
+#
 **PUBLIC METHODS:**
  
-#
+<br/>
 
 ```c++
  void Priority_DLinkedList<T>::Insert(T& data,bool save=true);
@@ -164,10 +171,9 @@ Priority_DLinkedList(void);
 Func(Node<T>* node, bool &stopItr);
 ```
 ` 'bool &stopItr' is a flag by default it's false but, if it'll true iteration will stop `
+
 #
 
-<br/>
-#
 **OPERATOR OVERLOADING:**
 
 <br/>
