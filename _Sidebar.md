@@ -1,1 +1,0 @@
-<h1> My Slide Bar </h1>
