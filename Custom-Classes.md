@@ -7,9 +7,10 @@
 <br/>
 <h5 align= "center " > Class Declaration</h5>
 
-
 ```c++
 #define ll long long // call long long as ll hereinafter
+```
+```c++
 class Contact {};
 ```
 **PRIVATE DATA:**
