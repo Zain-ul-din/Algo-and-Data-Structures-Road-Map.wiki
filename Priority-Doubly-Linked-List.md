@@ -184,7 +184,7 @@ Func(Node<T>* node, bool &stopItr);
 ` Returns Value at the given index. return null in the case of 'out of index' `
 #
 ```c++
- friend ostream& operator << (ostream& out , Priority_DLinkedList<T> list)
+ friend ostream& operator << (ostream& out , Priority_DLinkedList<T>& list)
 ```
 `std output`
 #
